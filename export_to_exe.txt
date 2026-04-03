@@ -1,0 +1,1 @@
+python -m PyInstaller --onefile --windowed --icon=images/icon_logo.ico --add-data "images;images" --add-data "music;music" main.py

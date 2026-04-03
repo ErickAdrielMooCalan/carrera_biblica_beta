@@ -12,11 +12,10 @@ TEAM_DISPLAY_TIME = 7
 question_window_ref = None
 
 teams = [
-    ("Oreb", "green"),
-    ("David", "blue"),
-    ("Even-Ezer", "red"),
-    ("Emmanuel", "orange"),
-    ("Génesis", "purple")
+    ("Emanuel", "green"),
+    ("Centinelas", "blue"),
+    ("Gedeón", "red"),
+    ("Peniel", "orange")
 ]
 
 current_team_index = 0
@@ -26,65 +25,65 @@ fullscreen = False
 
 # ---------- TEXTOS POR CASILLA ----------
 questions = {
-    1: {"intro": "¿Qué le prometió Jonatán a David cuando David le dijo lo que deseaba?",
-        "question": "¿Qué le prometió Jonatán a David cuando David le dijo lo que deseaba?"},
+    1: {"intro": "¿En qué templo específico colocaron los filisteos la cabeza de Saúl?",
+        "question": "¿En qué templo específico colocaron los filisteos la cabeza de Saúl?"},
 
-    2: {"intro": "¿Qué le preguntó el sacerdote Ahimelec a David cuando lo vio llegar solo?",
-        "question": "¿Qué le preguntó el sacerdote Ahimelec a David cuando lo vio llegar solo?"},
+    2: {"intro": "¿Cuál fue la razón principal que dio David a la asamblea para traer de regreso el arca de Dios?",
+        "question": "¿Cuál fue la razón principal que dio David a la asamblea para traer de regreso el arca de Dios?"},
 
-    3: {"intro": "¿Qué estaban haciendo los hombres de David cuando Saúl entró en la cueva?",
-        "question": "¿Qué estaban haciendo los hombres de David cuando Saúl entró en la cueva?"},
+    3: {"intro": "¿Cómo se llamaba el hijo primogénito de Benjamín?",
+        "question": "¿Cómo se llamaba el hijo primogénito de Benjamín?"},
 
-    4: {"intro": "¿Qué le dijeron a David que estaban haciendo los filisteos en Keila?",
-        "question": "¿Qué le dijeron a David que estaban haciendo los filisteos en Keila?"},
+    4: {"intro": "¿A qué animal mató Benaía hijo de Joiada dentro de un foso en un día de nieve?",
+        "question": "¿A qué animal mató Benaía hijo de Joiada dentro de un foso en un día de nieve?"},
 
-    5: {"intro": "¿Cuántos hombres escogidos de todo Israel tomó Saúl para buscar a David?",
-        "question": "¿Cuántos hombres escogidos de todo Israel tomó Saúl para buscar a David?"},
+    5: {"intro": "¿En qué momento específico se debían poner por orden los panes de la proposición?",
+        "question": "¿En qué momento específico se debían poner por orden los panes de la proposición?"},
 
-    6: {"intro": "¿Qué pidió David al sacerdote Ahimelec porque tenía hambre?",
-        "question": "¿Qué pidió David al sacerdote Ahimelec porque tenía hambre?"},
+    6: {"intro": "Menciona al menos 3 instrumentos musicales con los cuales se regocijaban David y todo Israel delante de Dios mientras transportaban el arca.",
+        "question": "Menciona al menos 3 instrumentos musicales con los cuales se regocijaban David y todo Israel delante de Dios mientras transportaban el arca."},
 
-    7: {"intro": "Uno de los hijos de Ahimelec huyó con David ¿Cómo se llamaba dicho personaje?",
-        "question": "Uno de los hijos de Ahimelec huyó con David ¿Cómo se llamaba dicho personaje?"},
+    7: {"intro": "¿Quién fue el personaje que edificó las ciudades de Ono y Lod con sus aldeas?",
+        "question": "¿Quién fue el personaje que edificó las ciudades de Ono y Lod con sus aldeas?"},
 
-    8: {"intro": "¿Dónde debía esconderse David según el plan que acordaron con Jonatán?",
-        "question": "¿Dónde debía esconderse David según el plan que acordaron con Jonatán?"},
+    8: {"intro": "¿En casa de quién quedó el arca después del incidente?",
+        "question": "¿En casa de quién quedó el arca después del incidente?"},
 
-    9: {"intro": "¿Qué hizo David para que pensaran que estaba loco delante de Aquis?",
-        "question": "¿Qué hizo David para que pensaran que estaba loco delante de Aquis?"},
+    9: {"intro": "¿De qué manera vinieron los hombres de guerra a Hebrón para poner a David por rey?",
+        "question": "¿De qué manera vinieron los hombres de guerra a Hebrón para poner a David por rey?"},
 
-    10: {"intro": "¿Qué le prometió Jonatán a David si su padre planeaba hacerle mal?",
-         "question": "¿Qué le prometió Jonatán a David si su padre planeaba hacerle mal?"},
+    10: {"intro": "¿En qué lugar específico cayeron heridos los israelitas cuando huían de los filisteos?",
+         "question": "¿En qué lugar específico cayeron heridos los israelitas cuando huían de los filisteos?"},
 
-    11: {"intro": "Cuando David huyó a la cueva de Adulam ¿Qué hicieron sus hermanos y toda la casa de su padre?",
-         "question": "Cuando David huyó a la cueva de Adulam ¿Qué hicieron sus hermanos y toda la casa de su padre?"},
+    11: {"intro": "¿Qué habilidades especiales tenían los hijos de Ulam?",
+         "question": "¿Qué habilidades especiales tenían los hijos de Ulam?"},
 
-    12: {"intro": "¿Qué espada le dio el sacerdote a David?",
-         "question": "¿Qué espada le dio el sacerdote a David?"},
+    12: {"intro": "¿Desde qué lugar hasta qué lugar derrotó el ejército de David a los filisteos siguiendo las instrucciones de Dios?",
+         "question": "¿Desde qué lugar hasta qué lugar derrotó el ejército de David a los filisteos siguiendo las instrucciones de Dios?"},
 
-    13: {"intro": "Menciona al menos una pregunta que le hizo David a Jonatán acerca de la razón por la que Saúl buscaba su vida",
-         "question": "Menciona al menos una pregunta que le hizo David a Jonatán acerca de la razón por la que Saúl buscaba su vida"},
+    13: {"intro": "¿Cuál fue la razón por la cual los habitantes de Judá fueron transportados a Babilonia?",
+         "question": "¿Cuál fue la razón por la cual los habitantes de Judá fueron transportados a Babilonia?"},
 
-    14: {"intro": "¿Qué le respondió Jehová a David cuando le preguntó si debía atacar a los filisteos?",
-         "question": "¿Qué le respondió Jehová a David cuando le preguntó si debía atacar a los filisteos?"},
+    14: {"intro": "¿Cuántos hombres de la tribu de Benjamín se unieron a David?",
+         "question": "¿Cuántos hombres de la tribu de Benjamín se unieron a David?"},
 
-    15: {"intro": "¿Qué le dijo Jehová a David sobre lo que harían con los vecinos de Keila?",
-         "question": "¿Qué le dijo Jehová a David sobre lo que harían con los vecinos de Keila?"},
+    15: {"intro": "¿Qué hizo David con el agua del pozo de Belén que los tres valientes le trajeron arriesgando sus vidas?",
+         "question": "¿Qué hizo David con el agua del pozo de Belén que los tres valientes le trajeron arriesgando sus vidas?"},
 
-    16: {"intro": "¿Qué hizo Jonatán cuando fue a ver a David en Hores?",
-         "question": "¿Qué hizo Jonatán cuando fue a ver a David en Hores?"},
+    16: {"intro": "¿De qué cosas específicas estaba a cargo Matatías?",
+         "question": "¿De qué cosas específicas estaba a cargo Matatías?"},
 
-    17: {"intro": "Cuando Saúl volvió de perseguir a los filisteos ¿Dónde le dijeron que estaba David?",
-         "question": "Cuando Saúl volvió de perseguir a los filisteos ¿Dónde le dijeron que estaba David?"},
+    17: {"intro": "Menciona al menos 2 cosas que hicieron los hombres valientes con los cuerpos de Saúl y de sus hijos.",
+         "question": "Menciona al menos 2 cosas que hicieron los hombres valientes con los cuerpos de Saúl y de sus hijos."},
 
-    18: {"intro": "Cuando David estuvo en la cueva de Adulam, ¿Cuántas personas se encontraban ahí?",
-         "question": "Cuando David estuvo en la cueva de Adulam, ¿Cuántas personas se encontraban ahí?"},
+    18: {"intro": "¿En qué lugar específico se extendieron los filisteos cuando subieron en busca de David?",
+         "question": "¿En qué lugar específico se extendieron los filisteos cuando subieron en busca de David?"},
 
-    19: {"intro": "Menciona al menos dos tipos de personas que se juntaron con David en la cueva de Adulam",
-         "question": "Menciona al menos dos tipos de personas que se juntaron con David en la cueva de Adulam"},
+    19: {"intro": "¿Quién fue el encargado de reparar el resto de la ciudad de Jerusalén después de que David edificó alrededor de Milo?",
+         "question": "¿Quién fue el encargado de reparar el resto de la ciudad de Jerusalén después de que David edificó alrededor de Milo?"},
 
-    20: {"intro": "¿Qué le pidió Saúl a David acerca de su descendencia?",
-         "question": "¿Qué le pidió Saúl a David acerca de su descendencia?"},
+    20: {"intro": "¿Cuántos hombres de la tribu de Efraín se unieron a David?",
+         "question": "¿Cuántos hombres de la tribu de Efraín se unieron a David?"},
 }
 # ---------- RUTA RECURSOS ----------
 def resource_path(relative_path):
@@ -288,7 +287,7 @@ fullscreen_btn = tk.Button(top_bar, text="Pantalla completa", font=("Arial", 14)
 fullscreen_btn.pack(side="left", padx=10)
 
 # ---------- TÍTULO ----------
-tk.Label(root, text="Carrera Bíblica 3 de Enero de 2026",
+tk.Label(root, text="Carrera Bíblica 4 de Abril de 2026",
          font=("Arial", 36, "bold")).pack(pady=20)
 
 # ---------- CUADRÍCULA ----------
